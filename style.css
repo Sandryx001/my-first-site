@@ -1,0 +1,41 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f6f8;
+    color: #000000;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1,h2{
+    color: #ec4899;
+     font-family: "Fredoka One", cursive;
+}
+
+p, li {
+    margin-bottom: 8px;
+    color:#000000;
+     font-family: "Pacifico", caveat;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+button{
+    background: #db2777;
+    color: white;
+    border: none;
+    padding 10px 20px;
+    border-radius: 20px;
+    font-family: "poppins", sans-serrif;
+    cursor: pointer;
+}
+button:hover{
+    background: #be185d;
+    
+}
